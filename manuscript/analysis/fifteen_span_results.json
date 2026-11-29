@@ -1,0 +1,365 @@
+{
+ "A": {
+  "wilson_mean": 0.3156,
+  "rank_mean": 5,
+  "wilson_loo": 0.513,
+  "rank_loo": 5,
+  "wilson_profile": [
+   [
+    "Lattimore",
+    0.4484
+   ],
+   [
+    "Lawrence",
+    0.4437
+   ],
+   [
+    "Fagles",
+    0.42
+   ],
+   [
+    "Mandelbaum",
+    0.3912
+   ],
+   [
+    "Lombardo",
+    0.3797
+   ],
+   [
+    "Murray",
+    0.379
+   ],
+   [
+    "Verity",
+    0.3713
+   ],
+   [
+    "Butler",
+    0.3467
+   ],
+   [
+    "Rieu",
+    0.3452
+   ],
+   [
+    "Chapman",
+    0.2844
+   ],
+   [
+    "Fitzgerald",
+    0.2642
+   ],
+   [
+    "Cowper",
+    0.2138
+   ],
+   [
+    "Butcher",
+    0.0702
+   ],
+   [
+    "Pope",
+    0.0604
+   ]
+  ],
+  "anchor_mean": 0.4132,
+  "other_mean": 0.289,
+  "contrast": 0.1243,
+  "chapman4": [
+   0.381,
+   0.2894,
+   0.0916
+  ],
+  "anchor_internal": 0.6581,
+  "r_jac": 0.6932,
+  "r_len": -0.0778,
+  "pca_var": [
+   0.1713,
+   0.1203
+  ],
+  "silhouette": {
+   "2": 0.2533,
+   "3": 0.1257,
+   "4": 0.12,
+   "5": 0.2011,
+   "6": 0.1874
+  },
+  "k": 2,
+  "clusters": {
+   "Butcher": 1,
+   "Butler": 0,
+   "Chapman": 0,
+   "Cowper": 0,
+   "Fagles": 0,
+   "Fitzgerald": 0,
+   "Lattimore": 0,
+   "Lombardo": 0,
+   "Pope": 0,
+   "Rieu": 0,
+   "Verity": 0,
+   "Wilson": 0,
+   "Murray": 0,
+   "Lawrence": 0,
+   "Mandelbaum": 0
+  },
+  "mean_others": {
+   "Butcher": 0.1208,
+   "Pope": 0.2604,
+   "Rieu": 0.2607,
+   "Fitzgerald": 0.2845,
+   "Wilson": 0.3156,
+   "Fagles": 0.3264,
+   "Chapman": 0.3271,
+   "Lombardo": 0.3423,
+   "Cowper": 0.3434,
+   "Butler": 0.3527,
+   "Murray": 0.3647,
+   "Lawrence": 0.3722,
+   "Mandelbaum": 0.3984,
+   "Verity": 0.4208,
+   "Lattimore": 0.4407
+  }
+ },
+ "B": {
+  "wilson_mean": 0.2285,
+  "rank_mean": 3,
+  "wilson_loo": 0.4075,
+  "rank_loo": 3,
+  "wilson_profile": [
+   [
+    "Butler",
+    0.4
+   ],
+   [
+    "Lattimore",
+    0.3395
+   ],
+   [
+    "Rieu",
+    0.3198
+   ],
+   [
+    "Lombardo",
+    0.3049
+   ],
+   [
+    "Fagles",
+    0.2709
+   ],
+   [
+    "Murray",
+    0.2517
+   ],
+   [
+    "Lawrence",
+    0.2211
+   ],
+   [
+    "Fitzgerald",
+    0.2148
+   ],
+   [
+    "Verity",
+    0.2127
+   ],
+   [
+    "Mandelbaum",
+    0.1598
+   ],
+   [
+    "Butcher",
+    0.147
+   ],
+   [
+    "Cowper",
+    0.1428
+   ],
+   [
+    "Chapman",
+    0.1243
+   ],
+   [
+    "Pope",
+    0.0892
+   ]
+  ],
+  "anchor_mean": 0.2744,
+  "other_mean": 0.216,
+  "contrast": 0.0584,
+  "chapman4": [
+   0.2369,
+   0.2251,
+   0.0117
+  ],
+  "anchor_internal": 0.5282,
+  "r_jac": 0.524,
+  "r_len": -0.1607,
+  "pca_var": [
+   0.1521,
+   0.118
+  ],
+  "silhouette": {
+   "2": 0.1614,
+   "3": 0.1318,
+   "4": 0.0988,
+   "5": 0.1129,
+   "6": 0.1314
+  },
+  "k": 2,
+  "clusters": {
+   "Butcher": 1,
+   "Butler": 0,
+   "Chapman": 0,
+   "Cowper": 0,
+   "Fagles": 0,
+   "Fitzgerald": 0,
+   "Lattimore": 0,
+   "Lombardo": 0,
+   "Pope": 0,
+   "Rieu": 0,
+   "Verity": 0,
+   "Wilson": 0,
+   "Murray": 0,
+   "Lawrence": 0,
+   "Mandelbaum": 0
+  },
+  "mean_others": {
+   "Butcher": 0.1245,
+   "Murray": 0.2242,
+   "Wilson": 0.2285,
+   "Lawrence": 0.2339,
+   "Rieu": 0.2443,
+   "Pope": 0.2624,
+   "Lombardo": 0.2634,
+   "Cowper": 0.2649,
+   "Fitzgerald": 0.2655,
+   "Fagles": 0.2679,
+   "Mandelbaum": 0.2703,
+   "Chapman": 0.274,
+   "Butler": 0.2875,
+   "Verity": 0.3097,
+   "Lattimore": 0.3371
+  }
+ },
+ "C": {
+  "wilson_mean": 0.3789,
+  "rank_mean": 5,
+  "wilson_loo": 0.5619,
+  "rank_loo": 5,
+  "wilson_profile": [
+   [
+    "Lattimore",
+    0.4484
+   ],
+   [
+    "Chapman",
+    0.4441
+   ],
+   [
+    "Lawrence",
+    0.4437
+   ],
+   [
+    "Fagles",
+    0.42
+   ],
+   [
+    "Fitzgerald",
+    0.4146
+   ],
+   [
+    "Mandelbaum",
+    0.3912
+   ],
+   [
+    "Lombardo",
+    0.3797
+   ],
+   [
+    "Murray",
+    0.379
+   ],
+   [
+    "Cowper",
+    0.3765
+   ],
+   [
+    "Verity",
+    0.3713
+   ],
+   [
+    "Butler",
+    0.3467
+   ],
+   [
+    "Rieu",
+    0.3452
+   ],
+   [
+    "Butcher",
+    0.2837
+   ],
+   [
+    "Pope",
+    0.2598
+   ]
+  ],
+  "anchor_mean": 0.4132,
+  "other_mean": 0.3695,
+  "contrast": 0.0437,
+  "chapman4": [
+   0.4209,
+   0.362,
+   0.0589
+  ],
+  "anchor_internal": 0.6581,
+  "r_jac": 0.626,
+  "r_len": 0.0466,
+  "pca_var": [
+   0.1635,
+   0.1338
+  ],
+  "silhouette": {
+   "2": 0.2269,
+   "3": 0.1138,
+   "4": 0.1534,
+   "5": 0.1125,
+   "6": 0.0892
+  },
+  "k": 2,
+  "clusters": {
+   "Butcher": 1,
+   "Butler": 0,
+   "Chapman": 0,
+   "Cowper": 0,
+   "Fagles": 0,
+   "Fitzgerald": 0,
+   "Lattimore": 0,
+   "Lombardo": 0,
+   "Pope": 0,
+   "Rieu": 1,
+   "Verity": 0,
+   "Wilson": 0,
+   "Murray": 0,
+   "Lawrence": 0,
+   "Mandelbaum": 0
+  },
+  "mean_others": {
+   "Butcher": 0.2829,
+   "Rieu": 0.3075,
+   "Butler": 0.3682,
+   "Lombardo": 0.371,
+   "Wilson": 0.3789,
+   "Fagles": 0.3862,
+   "Pope": 0.3934,
+   "Murray": 0.4168,
+   "Lawrence": 0.4213,
+   "Fitzgerald": 0.4327,
+   "Mandelbaum": 0.4522,
+   "Cowper": 0.47,
+   "Chapman": 0.4706,
+   "Verity": 0.4741,
+   "Lattimore": 0.4972
+  }
+ }
+}

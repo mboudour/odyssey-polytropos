@@ -1,14 +1,14 @@
 # odyssey-polytropos
 
-Data and code for the article *Odysseus πολύτροπος or complicated? An Exploratory Study of Homeric Greek Descriptor Families and Twelve English Translations of the Odyssey* (Moses Boudourides, *AI & Antiquity*, forthcoming).
+Data and code for the article *Odysseus πολύτροπος or complicated? An Exploratory Study of Homeric Greek Descriptor Families and Fifteen English Translations of the Odyssey* (Moses Boudourides, *AI & Antiquity*, forthcoming).
 
 ## Contents
 
 | Folder | Contents |
 |---|---|
-| `data/` | The twelve English spans aligned to *Od.* 1.1 (`polytropon_seed_annotations.csv`), their 384-dimensional embeddings (`english_rendering_embeddings.npy`), PCA coordinates and nearest neighbours. |
+| `data/` | The fifteen English spans aligned to *Od.* 1.1 in three versions (`fifteen_spans.csv`; version C, with each translator's head noun, is the main analysis), their 384-dimensional embeddings (`fifteen_span_embeddings_{A,B,C}.npy`) and the PCA coordinates of Figure 1 (`english_rendering_pca_C.csv`). The files for the twelve spans as first submitted are kept alongside. |
 | `embedding_exploration/` | The Greek inventory of 217 verse occurrences across fourteen stem families (`greek_candidate_embedding_metadata.csv`), the verse and family-centroid embeddings, the centroid PCA map, nearest neighbours, silhouette diagnostics and the run manifest (`run_manifest.json`) with model identifiers, commit hash, random seed and input checksums. |
-| `manuscript/analysis/` | Pairwise cosine tables, Wilson-centred metrics and the anchor comparison. |
+| `manuscript/analysis/` | Results for the fifteen spans (`fifteen_span_results.json`, `*_C.csv`), the head-noun control, and the analysis outputs of the submission. |
 | `manuscript/figures/` | The figures of the article. |
 | `scripts/` | Analysis, validation and plotting scripts (see `scripts/README.md`). |
 
