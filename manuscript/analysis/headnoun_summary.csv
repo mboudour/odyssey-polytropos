@@ -1,0 +1,4 @@
+variant,wilson_nearest,wilson_nearest_cosine,wilson_lattimore_cosine,wilson_mean_to_anchors,wilson_mean_to_other8,anchor_minus_other,corr_cosine_jaccard,corr_cosine_length_difference
+A_as_submitted,Lattimore,0.4484,0.4484,0.4132,0.2456,0.1676,0.6358,-0.004
+B_no_head_noun,Butler,0.4,0.3395,0.2744,0.2179,0.0565,0.525,-0.1643
+C_head_noun_everywhere,Lattimore,0.4484,0.4484,0.4132,0.3563,0.0569,0.606,0.0744
