@@ -1,10 +1,13 @@
 # Scripts
 
-This folder separates executable and reproducibility-oriented files from the manuscript, figures, fonts, bibliography, and bundled analysis data. The manuscript itself does not execute the Python scripts; only the build script is required to compile the paper.
+Analysis, validation and plotting scripts. Run them from the repository root.
 
 | File | Purpose | Use in this project |
 |---|---|---|
-| `build_xelatex.sh` | Builds the manuscript with XeLaTeX and BibTeX. | Run from the project root with `bash scripts/build_xelatex.sh`. It compiles the self-contained manuscript using bundled figures and fonts. |
+| `analyze_wilson_translationwide.py` | Computes Wilson's position within the full twelve-item English matrix (pairwise cosines, mean proximity, leave-one-out centroid proximity). | `python3 scripts/analyze_wilson_translationwide.py`; writes to `manuscript/analysis/`. |
+| `validate_wilson_translationwide.py` | Checks the outputs of the preceding script against the embedding matrix. | `python3 scripts/validate_wilson_translationwide.py`. |
+| `plot_wilson_translationwide.py` | Figure 2: each span's mean cosine similarity to the other eleven. | `python3 scripts/plot_wilson_translationwide.py`. |
+| `plot_english_pca.py` | Figure 1: PCA map of the twelve English span embeddings. | `python3 scripts/plot_english_pca.py data/english_rendering_embedding_map.csv manuscript/figures/english_rendering_pca.png`. |
 | `analyze_wilson_many_turns.py` | Reproduces the Wilson-centered descriptive comparison from the supplied 12-item English embedding matrix and metadata. | Run from the project root with `python3 scripts/analyze_wilson_many_turns.py`. It writes numeric outputs to `manuscript/analysis/`. It does not call a model service or create inferential tests. |
 | `plot_wilson_many_turns.py` | Recreates the supplementary Wilson–many-turns figure from the output of the preceding analysis and the supplied English PCA map. | Run after the analysis script with `python3 scripts/plot_wilson_many_turns.py`. It writes `manuscript/figures/wilson_many_turns_comparison.png`. |
 | `redraw_greek_pca_collision_free.py` | Produces the collision-free Greek PCA annotation layout. | Retained for methodological transparency. Re-running it requires the original Greek analysis inputs; the validated PNG is already in `manuscript/figures/`. |
