@@ -1,0 +1,5 @@
+metric,value,n_pairs,interpretation
+Wilson mean cosine to explicit turn-phrase anchors,0.41323351860046387,3,"Descriptive mean similarity to Fagles, Lattimore, and Verity; the anchor choice follows literal English phrasing, not the provisional codes."
+Wilson mean cosine to other non-anchor renderings,0.24560034275054932,8,Descriptive mean similarity to the remaining eight non-anchor renderings.
+Wilson anchor-minus-non-anchor contrast,0.16763317584991455,11,A within-set descriptive contrast only; it is not a population estimate or significance test.
+Internal mean cosine of explicit turn-phrase anchors,0.658123791217804,3,"The cohesion of Fagles, Lattimore, and Verity under the same encoder; it is not a semantic equivalence score."

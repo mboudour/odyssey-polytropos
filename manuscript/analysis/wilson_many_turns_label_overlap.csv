@@ -1,0 +1,12 @@
+query_rendering_id,comparison_rendering_id,comparison_translation,query_provisional_labels,comparison_provisional_labels,shared_provisional_labels,jaccard_overlap,is_explicit_turn_phrase_anchor
+E012,E005,Fagles,COMP,COMP|MULT|TURN,COMP,0.3333333333333333,True
+E012,E001,Butcher,COMP,ADAPT,,0.0,False
+E012,E002,Butler,COMP,EXP|ING,,0.0,False
+E012,E003,Chapman,COMP,MULT|WIS,,0.0,False
+E012,E004,Cowper,COMP,ING|MULT|WIS,,0.0,False
+E012,E006,Fitzgerald,COMP,EXP|MULT,,0.0,False
+E012,E007,Lattimore,COMP,MULT,,0.0,True
+E012,E008,Lombardo,COMP,EXP|ING,,0.0,False
+E012,E009,Pope,COMP,MULT|WIS,,0.0,False
+E012,E010,Rieu,COMP,ING,,0.0,False
+E012,E011,Verity,COMP,MULT|TURN,,0.0,True

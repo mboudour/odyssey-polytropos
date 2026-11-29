@@ -1,0 +1,44 @@
+{
+  "generated_utc": "2026-07-28T20:45:17.080355+00:00",
+  "scope": "Computational integrity only; no lexical, morphological, referential, or semantic validation.",
+  "source_sha256": "dd6b8fa403f766716707a3cf6c90fe03c86b1491f77522c0f9744f1e50a6e91a",
+  "counts": {
+    "source_verse_rows": 12107,
+    "greek_candidate_metadata_rows": 217,
+    "greek_embedding_shape": [
+      217,
+      768
+    ],
+    "stem_rows": 14,
+    "stem_embedding_shape": [
+      14,
+      768
+    ],
+    "english_rendering_rows": 12,
+    "english_embedding_shape": [
+      12,
+      384
+    ]
+  },
+  "literal_evidence_checks": {
+    "candidate_loci_missing_from_source": [],
+    "candidate_verses_not_matching_source": [],
+    "candidate_surface_forms_not_in_stored_verse": [],
+    "non_exact_canonical_statuses": []
+  },
+  "passed": true,
+  "failures": [],
+  "output_hashes": {
+    "greek_candidate_embedding_metadata.csv": "e66de3c6094a142834af329eaf3644401f34c4d2e00fa825722dd071884fb2be",
+    "greek_candidate_embeddings.npy": "c4a0639669e9364df4a6bf2af59a07077b2d8dba0799d87eee8dcd671a3fca8b",
+    "greek_stem_centroid_map.csv": "6f86eb22bda119b02e355423088f09d11d1af22a837f8fa25b75ae79f687e21b",
+    "greek_stem_centroid_embeddings.npy": "2c327a0e3ff823e3f14dee5fb19e7190209b6ec351cf94179ff71cd4846c5280",
+    "english_rendering_embedding_map.csv": "069af4477f887515feca3d1790dbe4402c9c8e92342150dd9bfcaf817385f665",
+    "english_rendering_embeddings.npy": "a08f6519835c867d4c3afc06974f5ffd253217bb304a8e80bb0e56bdf76e95f7"
+  },
+  "limitations": [
+    "A literal evidence pass does not establish a correct lemma, stem, morphology, referent, epithet status, or translation.",
+    "Embedding similarity and clustering remain exploratory and reviewer-free.",
+    "This validator confirms that each published candidate row is anchored to the source text under the recorded locus."
+  ]
+}

@@ -1,0 +1,12 @@
+rank,query_rendering_id,query_translation,query_span,comparison_rendering_id,comparison_translation,comparison_span,is_explicit_turn_phrase_anchor,cosine_similarity
+1,E012,Wilson,a complicated man,E007,Lattimore,the man of many ways,True,0.4483996629714966
+2,E012,Wilson,a complicated man,E005,Fagles,the man of twists and turns,True,0.42000889778137207
+3,E012,Wilson,a complicated man,E008,Lombardo,the cunning hero,False,0.37974488735198975
+4,E012,Wilson,a complicated man,E011,Verity,the man of many turns,True,0.37129196524620056
+5,E012,Wilson,a complicated man,E002,Butler,ingenious hero,False,0.34670543670654297
+6,E012,Wilson,a complicated man,E010,Rieu,that resourceful man,False,0.345223993062973
+7,E012,Wilson,a complicated man,E003,Chapman,many a way / wound with his wisdom,False,0.28444603085517883
+8,E012,Wilson,a complicated man,E006,Fitzgerald,skilled in all ways of contending,False,0.26422467827796936
+9,E012,Wilson,a complicated man,E004,Cowper,for shrewdness famed / genius versatile,False,0.21382467448711395
+10,E012,Wilson,a complicated man,E001,Butcher,so ready at need,False,0.07022147625684738
+11,E012,Wilson,a complicated man,E009,Pope,for wisdom's various arts renown'd,False,0.06041163578629494

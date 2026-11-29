@@ -1,0 +1,13 @@
+{
+  "scope": "Numerical integrity only; not semantic or literary validation.",
+  "passed": true,
+  "failures": [],
+  "counts": {
+    "translation_rows": 12,
+    "embedding_shape": [
+      12,
+      384
+    ],
+    "pairwise_rows": 66
+  }
+}

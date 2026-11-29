@@ -1,0 +1,110 @@
+{
+  "generated_utc": "2026-07-28T20:42:16.486617+00:00",
+  "analysis_type": "Reviewer-free exploratory embedding similarity and clustering; no philological labels validated",
+  "random_seed": 20260728,
+  "inputs": {
+    "source_replacement/Homer_Odyssey_Ancient_Greek_Perseus.txt": {
+      "sha256": "dd6b8fa403f766716707a3cf6c90fe03c86b1491f77522c0f9744f1e50a6e91a"
+    },
+    "stemmed_odysseus_inventory/stemmed_descriptor_occurrences.csv": {
+      "sha256": "7b866d7a28af8382c619d713a8682804938ce874c839f306b427fcbb5e95adb0"
+    },
+    "polytropon_seed_annotations.csv": {
+      "sha256": "0a59302d34ba06761d1808965567d4974027831c1309b6e8868d6eace18df34e"
+    }
+  },
+  "counts": {
+    "literal_greek_candidate_occurrences": 217,
+    "stem_families": 14,
+    "english_renderings_of_polytrop": 12
+  },
+  "greek_embedding": {
+    "model_id": "pranaydeeps/Ancient-Greek-BERT",
+    "model_commit_hash": "5e3e29ece1d63029baa226f11105b1e8277c4f07",
+    "tokenizer_class": "BertTokenizer",
+    "model_class": "BertModel",
+    "device": "cpu",
+    "max_length": 128,
+    "unknown_token_count": 165,
+    "attended_token_count": 3864,
+    "unknown_token_rate": 0.042701863354037264,
+    "truncated_example_count": 0,
+    "embedding_dimension": 768
+  },
+  "english_embedding": {
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_class": "SentenceTransformer",
+    "device": "cpu",
+    "embedding_dimension": 384
+  },
+  "exploratory_cluster_selection": {
+    "greek_stem_centroids": {
+      "selected_k": 2,
+      "silhouette_candidates": [
+        {
+          "k": 2,
+          "cosine_silhouette": 0.3920406997203827
+        },
+        {
+          "k": 3,
+          "cosine_silhouette": 0.18349167704582214
+        },
+        {
+          "k": 4,
+          "cosine_silhouette": 0.14394071698188782
+        },
+        {
+          "k": 5,
+          "cosine_silhouette": 0.14470729231834412
+        },
+        {
+          "k": 6,
+          "cosine_silhouette": 0.19175457954406738
+        }
+      ]
+    },
+    "english_renderings": {
+      "selected_k": 2,
+      "silhouette_candidates": [
+        {
+          "k": 2,
+          "cosine_silhouette": 0.22999991476535797
+        },
+        {
+          "k": 3,
+          "cosine_silhouette": 0.11052519083023071
+        },
+        {
+          "k": 4,
+          "cosine_silhouette": 0.10795512795448303
+        },
+        {
+          "k": 5,
+          "cosine_silhouette": 0.1943454146385193
+        },
+        {
+          "k": 6,
+          "cosine_silhouette": 0.1795087605714798
+        }
+      ]
+    }
+  },
+  "software": {
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "platform": "Linux-6.1.102-x86_64-with-glibc2.39",
+    "torch": "2.13.0+cu130",
+    "transformers": "5.14.1",
+    "sentence_transformers": "5.6.1",
+    "scikit_learn": "1.9.0",
+    "scipy": "1.18.0",
+    "pandas": "3.0.3",
+    "numpy": "2.4.6"
+  },
+  "limits": [
+    "No human review, morphology validation, lemma assignment, or referent verification was performed in this run.",
+    "Greek candidate rows originate in a previous high-recall source-form table and may include non-Odyssean or non-descriptor uses.",
+    "Clusters are vector-space display conventions, not semantic, philological, or causal classifications.",
+    "The English labels and spans are provisional inherited inputs and were not revalidated here.",
+    "No supervised MLP was trained because this reviewer-free dataset has no validated gold labels."
+  ]
+}

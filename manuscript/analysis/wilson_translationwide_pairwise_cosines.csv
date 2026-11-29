@@ -1,0 +1,67 @@
+translation_a,span_a,translation_b,span_b,cosine_similarity
+Butcher,so ready at need,Butler,ingenious hero,0.1573331356048584
+Butcher,so ready at need,Chapman,many a way / wound with his wisdom,0.06312154233455658
+Butcher,so ready at need,Cowper,for shrewdness famed / genius versatile,0.12730689346790314
+Butcher,so ready at need,Fagles,the man of twists and turns,0.09988788515329361
+Butcher,so ready at need,Fitzgerald,skilled in all ways of contending,0.09487395733594894
+Butcher,so ready at need,Lattimore,the man of many ways,0.11576108634471893
+Butcher,so ready at need,Lombardo,the cunning hero,0.11409818381071091
+Butcher,so ready at need,Pope,for wisdom's various arts renown'd,0.15496636927127838
+Butcher,so ready at need,Rieu,that resourceful man,0.17706508934497833
+Butcher,so ready at need,Verity,the man of many turns,0.15910179913043976
+Butcher,so ready at need,Wilson,a complicated man,0.07022147625684738
+Butler,ingenious hero,Chapman,many a way / wound with his wisdom,0.3249152898788452
+Butler,ingenious hero,Cowper,for shrewdness famed / genius versatile,0.5175361633300781
+Butler,ingenious hero,Fagles,the man of twists and turns,0.2805238366127014
+Butler,ingenious hero,Fitzgerald,skilled in all ways of contending,0.4039822816848755
+Butler,ingenious hero,Lattimore,the man of many ways,0.3286907970905304
+Butler,ingenious hero,Lombardo,the cunning hero,0.5940570831298828
+Butler,ingenious hero,Pope,for wisdom's various arts renown'd,0.36114048957824707
+Butler,ingenious hero,Rieu,that resourceful man,0.305799275636673
+Butler,ingenious hero,Verity,the man of many turns,0.29483556747436523
+Butler,ingenious hero,Wilson,a complicated man,0.34670543670654297
+Chapman,many a way / wound with his wisdom,Cowper,for shrewdness famed / genius versatile,0.3188309073448181
+Chapman,many a way / wound with his wisdom,Fagles,the man of twists and turns,0.29882654547691345
+Chapman,many a way / wound with his wisdom,Fitzgerald,skilled in all ways of contending,0.22183698415756226
+Chapman,many a way / wound with his wisdom,Lattimore,the man of many ways,0.5390312075614929
+Chapman,many a way / wound with his wisdom,Lombardo,the cunning hero,0.3004773259162903
+Chapman,many a way / wound with his wisdom,Pope,for wisdom's various arts renown'd,0.49080926179885864
+Chapman,many a way / wound with his wisdom,Rieu,that resourceful man,0.18111996352672577
+Chapman,many a way / wound with his wisdom,Verity,the man of many turns,0.44775110483169556
+Chapman,many a way / wound with his wisdom,Wilson,a complicated man,0.28444603085517883
+Cowper,for shrewdness famed / genius versatile,Fagles,the man of twists and turns,0.28256532549858093
+Cowper,for shrewdness famed / genius versatile,Fitzgerald,skilled in all ways of contending,0.45848965644836426
+Cowper,for shrewdness famed / genius versatile,Lattimore,the man of many ways,0.3210294842720032
+Cowper,for shrewdness famed / genius versatile,Lombardo,the cunning hero,0.5357118248939514
+Cowper,for shrewdness famed / genius versatile,Pope,for wisdom's various arts renown'd,0.38728809356689453
+Cowper,for shrewdness famed / genius versatile,Rieu,that resourceful man,0.3037014305591583
+Cowper,for shrewdness famed / genius versatile,Verity,the man of many turns,0.32854029536247253
+Cowper,for shrewdness famed / genius versatile,Wilson,a complicated man,0.21382467448711395
+Fagles,the man of twists and turns,Fitzgerald,skilled in all ways of contending,0.1582111269235611
+Fagles,the man of twists and turns,Lattimore,the man of many ways,0.501916229724884
+Fagles,the man of twists and turns,Lombardo,the cunning hero,0.4454086720943451
+Fagles,the man of twists and turns,Pope,for wisdom's various arts renown'd,0.15366670489311218
+Fagles,the man of twists and turns,Rieu,that resourceful man,0.18034398555755615
+Fagles,the man of twists and turns,Verity,the man of many turns,0.6999703645706177
+Fagles,the man of twists and turns,Wilson,a complicated man,0.42000889778137207
+Fitzgerald,skilled in all ways of contending,Lattimore,the man of many ways,0.3144994378089905
+Fitzgerald,skilled in all ways of contending,Lombardo,the cunning hero,0.3425562381744385
+Fitzgerald,skilled in all ways of contending,Pope,for wisdom's various arts renown'd,0.2464291900396347
+Fitzgerald,skilled in all ways of contending,Rieu,that resourceful man,0.3094513416290283
+Fitzgerald,skilled in all ways of contending,Verity,the man of many turns,0.281139075756073
+Fitzgerald,skilled in all ways of contending,Wilson,a complicated man,0.26422467827796936
+Lattimore,the man of many ways,Lombardo,the cunning hero,0.33485445380210876
+Lattimore,the man of many ways,Pope,for wisdom's various arts renown'd,0.29322701692581177
+Lattimore,the man of many ways,Rieu,that resourceful man,0.29417678713798523
+Lattimore,the man of many ways,Verity,the man of many turns,0.7724848389625549
+Lattimore,the man of many ways,Wilson,a complicated man,0.4483996629714966
+Lombardo,the cunning hero,Pope,for wisdom's various arts renown'd,0.23824681341648102
+Lombardo,the cunning hero,Rieu,that resourceful man,0.23323476314544678
+Lombardo,the cunning hero,Verity,the man of many turns,0.39144113659858704
+Lombardo,the cunning hero,Wilson,a complicated man,0.37974488735198975
+Pope,for wisdom's various arts renown'd,Rieu,that resourceful man,0.21680520474910736
+Pope,for wisdom's various arts renown'd,Verity,the man of many turns,0.27054065465927124
+Pope,for wisdom's various arts renown'd,Wilson,a complicated man,0.06041163578629494
+Rieu,that resourceful man,Verity,the man of many turns,0.224186509847641
+Rieu,that resourceful man,Wilson,a complicated man,0.345223993062973
+Verity,the man of many turns,Wilson,a complicated man,0.37129196524620056

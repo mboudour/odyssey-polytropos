@@ -1,0 +1,17 @@
+{
+  "generated_utc": "2026-07-28T20:44:49.972211+00:00",
+  "purpose": "Restore canonical source locators from literal complete source verses after numeric-locator coercion.",
+  "source_sha256": "dd6b8fa403f766716707a3cf6c90fe03c86b1491f77522c0f9744f1e50a6e91a",
+  "metadata_sha256_after_repair": "e66de3c6094a142834af329eaf3644401f34c4d2e00fa825722dd071884fb2be",
+  "row_count": 217,
+  "canonical_status_counts": {
+    "EXACT_TEXT": 124,
+    "EXACT_TEXT_PLUS_INHERITED_NUMERIC_KEY": 93
+  },
+  "policy": "Only rows with an EXACT* status have their book_line substituted by a canonical source locator. Unresolved rows remain flagged and are not silently repaired.",
+  "limitations": [
+    "The source-text match validates literal verse evidence, not lemma, morphology, referent, or descriptor status.",
+    "Repeated formulaic verses can be ambiguous if the inherited numeric locator cannot disambiguate them.",
+    "The repair does not recompute embeddings; it repairs evidence display and auditability only."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "Reviewer-free descriptive comparison of twelve pre-extracted English spans aligned to Odyssey 1.1.",
+  "inputs": {
+    "map": "english_rendering_embedding_map.csv",
+    "embedding_matrix": "english_rendering_embeddings.npy",
+    "n_renderings": 12,
+    "embedding_shape": [
+      12,
+      384
+    ]
+  },
+  "focal_rendering": {
+    "rendering_id": "E012",
+    "translation": "Wilson",
+    "span": "a complicated man"
+  },
+  "explicit_turn_phrase_anchors": [
+    {
+      "rendering_id": "E005",
+      "translation_id": "Fagles",
+      "english_span": "the man of twists and turns"
+    },
+    {
+      "rendering_id": "E007",
+      "translation_id": "Lattimore",
+      "english_span": "the man of many ways"
+    },
+    {
+      "rendering_id": "E011",
+      "translation_id": "Verity",
+      "english_span": "the man of many turns"
+    }
+  ],
+  "limitations": [
+    "The embeddings describe representation-specific cosine proximity, not lexical equivalence or translation adequacy.",
+    "The twelve renderings are a curated microcorpus, not a probability sample; no inferential test is reported.",
+    "The supplied annotation codes are provisional and are reported only as transparent inherited metadata.",
+    "This English-line analysis does not test the poem-wide Greek contextual-centroid analysis directly."
+  ]
+}

@@ -1,0 +1,13 @@
+source_id,source_form,source_lemma,translation_id,english_span,semantic_labels,alignment_confidence,annotation_status,notes
+1.1,πολύτροπον,πολύτροπος,Butcher,"so ready at need",ADAPT,high,provisional,"Readiness/adaptability is foregrounded; expert review required."
+1.1,πολύτροπον,πολύτροπος,Butler,"ingenious hero",ING|EXP,high,provisional,"Ingenuity plus heroic expansion."
+1.1,πολύτροπον,πολύτροπος,Chapman,"many a way / wound with his wisdom",MULT|WIS,medium,provisional,"Phrase-level rendering extends across lines."
+1.1,πολύτροπον,πολύτροπος,Cowper,"for shrewdness famed / genius versatile",ING|MULT|WIS,medium,provisional,"Phrase-level rendering uses coordinated descriptors."
+1.1,πολύτροπον,πολύτροπος,Fagles,"the man of twists and turns",MULT|TURN|COMP,high,provisional,"Idiomatic nominal phrase."
+1.1,πολύτροπον,πολύτροπος,Fitzgerald,"skilled in all ways of contending",MULT|EXP,high,provisional,"Interpretive expansion foregrounds contest."
+1.1,πολύτροπον,πολύτροπος,Lattimore,"the man of many ways",MULT,high,provisional,"Close multiplicity/versatility phrasing."
+1.1,πολύτροπον,πολύτροπος,Lombardo,"the cunning hero",ING|EXP,high,provisional,"Ingenuity plus heroic expansion."
+1.1,πολύτροπον,πολύτροπος,Pope,"for wisdom's various arts renown'd",WIS|MULT,high,provisional,"Wisdom combined with multiplicity."
+1.1,πολύτροπον,πολύτροπος,Rieu,"that resourceful man",ING,high,provisional,"Resourcefulness grouped with ingenuity provisionally."
+1.1,πολύτροπον,πολύτροπος,Verity,"the man of many turns",MULT|TURN,high,provisional,"Close formal-calque-like phrase."
+1.1,πολύτροπον,πολύτροπος,Wilson,"a complicated man",COMP,high,provisional,"Complexity/ambiguity foregrounded."

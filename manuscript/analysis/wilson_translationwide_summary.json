@@ -1,0 +1,19 @@
+{
+  "analysis_scope": "Descriptive comparison of fixed sentence-embedding vectors for twelve pre-extracted English spans at Odyssey 1.1. No result here establishes translational adequacy, Homeric lexical meaning, authorial intention, or reader response.",
+  "embedding_input": "english_rendering_embeddings.npy",
+  "inventory_input": "polytropon_seed_annotations.csv",
+  "model_recorded_in_prior_workflow": "sentence-transformers/all-MiniLM-L6-v2",
+  "n_renderings": 12,
+  "wilson_span": "a complicated man",
+  "wilson_mean_cosine_to_other_11": 0.29131844639778137,
+  "wilson_rank_from_lowest_mean_cosine": 5,
+  "wilson_cosine_to_leave_one_out_centroid": 0.4777650237083435,
+  "wilson_rank_from_lowest_centroid_similarity": 5,
+  "wilson_nearest_neighbor": "Lattimore",
+  "wilson_nearest_neighbor_cosine": 0.4483996629714966,
+  "wilson_mean_cosine_to_MULT_label_group": 0.29465821385383606,
+  "wilson_mean_cosine_to_non_MULT_label_group": 0.28547394275665283,
+  "wilson_MULT_minus_non_MULT": 0.009184271097183228,
+  "literal_complicated_count_among_12": 1,
+  "literal_complicated_interpretation": "The exact English lexical item 'complicated' appears in Wilson alone among the twelve pre-extracted spans. This is a corpus fact about the supplied inventory, not a semantic verdict."
+}

@@ -1,0 +1,61 @@
+query_id,rank,neighbor_id,cosine_similarity,query_translation_id,neighbor_translation_id,query_english_span,neighbor_english_span,query_semantic_labels,neighbor_semantic_labels
+E001,1,E010,0.17706508934497833,Butcher,Rieu,so ready at need,that resourceful man,ADAPT,ING
+E001,2,E011,0.15910179913043976,Butcher,Verity,so ready at need,the man of many turns,ADAPT,MULT|TURN
+E001,3,E002,0.1573331356048584,Butcher,Butler,so ready at need,ingenious hero,ADAPT,ING|EXP
+E001,4,E009,0.15496636927127838,Butcher,Pope,so ready at need,for wisdom's various arts renown'd,ADAPT,WIS|MULT
+E001,5,E004,0.12730689346790314,Butcher,Cowper,so ready at need,for shrewdness famed / genius versatile,ADAPT,ING|MULT|WIS
+E002,1,E008,0.5940570831298828,Butler,Lombardo,ingenious hero,the cunning hero,ING|EXP,ING|EXP
+E002,2,E004,0.5175361633300781,Butler,Cowper,ingenious hero,for shrewdness famed / genius versatile,ING|EXP,ING|MULT|WIS
+E002,3,E006,0.4039822816848755,Butler,Fitzgerald,ingenious hero,skilled in all ways of contending,ING|EXP,MULT|EXP
+E002,4,E009,0.36114048957824707,Butler,Pope,ingenious hero,for wisdom's various arts renown'd,ING|EXP,WIS|MULT
+E002,5,E012,0.34670543670654297,Butler,Wilson,ingenious hero,a complicated man,ING|EXP,COMP
+E003,1,E007,0.5390312075614929,Chapman,Lattimore,many a way / wound with his wisdom,the man of many ways,MULT|WIS,MULT
+E003,2,E009,0.49080926179885864,Chapman,Pope,many a way / wound with his wisdom,for wisdom's various arts renown'd,MULT|WIS,WIS|MULT
+E003,3,E011,0.44775110483169556,Chapman,Verity,many a way / wound with his wisdom,the man of many turns,MULT|WIS,MULT|TURN
+E003,4,E002,0.3249152898788452,Chapman,Butler,many a way / wound with his wisdom,ingenious hero,MULT|WIS,ING|EXP
+E003,5,E004,0.3188309073448181,Chapman,Cowper,many a way / wound with his wisdom,for shrewdness famed / genius versatile,MULT|WIS,ING|MULT|WIS
+E004,1,E008,0.5357118248939514,Cowper,Lombardo,for shrewdness famed / genius versatile,the cunning hero,ING|MULT|WIS,ING|EXP
+E004,2,E002,0.5175361633300781,Cowper,Butler,for shrewdness famed / genius versatile,ingenious hero,ING|MULT|WIS,ING|EXP
+E004,3,E006,0.45848965644836426,Cowper,Fitzgerald,for shrewdness famed / genius versatile,skilled in all ways of contending,ING|MULT|WIS,MULT|EXP
+E004,4,E009,0.38728809356689453,Cowper,Pope,for shrewdness famed / genius versatile,for wisdom's various arts renown'd,ING|MULT|WIS,WIS|MULT
+E004,5,E011,0.32854029536247253,Cowper,Verity,for shrewdness famed / genius versatile,the man of many turns,ING|MULT|WIS,MULT|TURN
+E005,1,E011,0.6999703645706177,Fagles,Verity,the man of twists and turns,the man of many turns,MULT|TURN|COMP,MULT|TURN
+E005,2,E007,0.501916229724884,Fagles,Lattimore,the man of twists and turns,the man of many ways,MULT|TURN|COMP,MULT
+E005,3,E008,0.4454086720943451,Fagles,Lombardo,the man of twists and turns,the cunning hero,MULT|TURN|COMP,ING|EXP
+E005,4,E012,0.42000889778137207,Fagles,Wilson,the man of twists and turns,a complicated man,MULT|TURN|COMP,COMP
+E005,5,E003,0.29882654547691345,Fagles,Chapman,the man of twists and turns,many a way / wound with his wisdom,MULT|TURN|COMP,MULT|WIS
+E006,1,E004,0.45848965644836426,Fitzgerald,Cowper,skilled in all ways of contending,for shrewdness famed / genius versatile,MULT|EXP,ING|MULT|WIS
+E006,2,E002,0.4039822816848755,Fitzgerald,Butler,skilled in all ways of contending,ingenious hero,MULT|EXP,ING|EXP
+E006,3,E008,0.3425562381744385,Fitzgerald,Lombardo,skilled in all ways of contending,the cunning hero,MULT|EXP,ING|EXP
+E006,4,E007,0.3144994378089905,Fitzgerald,Lattimore,skilled in all ways of contending,the man of many ways,MULT|EXP,MULT
+E006,5,E010,0.3094513416290283,Fitzgerald,Rieu,skilled in all ways of contending,that resourceful man,MULT|EXP,ING
+E007,1,E011,0.7724848389625549,Lattimore,Verity,the man of many ways,the man of many turns,MULT,MULT|TURN
+E007,2,E003,0.5390312075614929,Lattimore,Chapman,the man of many ways,many a way / wound with his wisdom,MULT,MULT|WIS
+E007,3,E005,0.501916229724884,Lattimore,Fagles,the man of many ways,the man of twists and turns,MULT,MULT|TURN|COMP
+E007,4,E012,0.4483996629714966,Lattimore,Wilson,the man of many ways,a complicated man,MULT,COMP
+E007,5,E008,0.33485445380210876,Lattimore,Lombardo,the man of many ways,the cunning hero,MULT,ING|EXP
+E008,1,E002,0.5940570831298828,Lombardo,Butler,the cunning hero,ingenious hero,ING|EXP,ING|EXP
+E008,2,E004,0.5357118248939514,Lombardo,Cowper,the cunning hero,for shrewdness famed / genius versatile,ING|EXP,ING|MULT|WIS
+E008,3,E005,0.4454086720943451,Lombardo,Fagles,the cunning hero,the man of twists and turns,ING|EXP,MULT|TURN|COMP
+E008,4,E011,0.39144113659858704,Lombardo,Verity,the cunning hero,the man of many turns,ING|EXP,MULT|TURN
+E008,5,E012,0.37974488735198975,Lombardo,Wilson,the cunning hero,a complicated man,ING|EXP,COMP
+E009,1,E003,0.49080926179885864,Pope,Chapman,for wisdom's various arts renown'd,many a way / wound with his wisdom,WIS|MULT,MULT|WIS
+E009,2,E004,0.38728809356689453,Pope,Cowper,for wisdom's various arts renown'd,for shrewdness famed / genius versatile,WIS|MULT,ING|MULT|WIS
+E009,3,E002,0.36114048957824707,Pope,Butler,for wisdom's various arts renown'd,ingenious hero,WIS|MULT,ING|EXP
+E009,4,E007,0.29322701692581177,Pope,Lattimore,for wisdom's various arts renown'd,the man of many ways,WIS|MULT,MULT
+E009,5,E011,0.27054065465927124,Pope,Verity,for wisdom's various arts renown'd,the man of many turns,WIS|MULT,MULT|TURN
+E010,1,E012,0.345223993062973,Rieu,Wilson,that resourceful man,a complicated man,ING,COMP
+E010,2,E006,0.3094513416290283,Rieu,Fitzgerald,that resourceful man,skilled in all ways of contending,ING,MULT|EXP
+E010,3,E002,0.305799275636673,Rieu,Butler,that resourceful man,ingenious hero,ING,ING|EXP
+E010,4,E004,0.3037014305591583,Rieu,Cowper,that resourceful man,for shrewdness famed / genius versatile,ING,ING|MULT|WIS
+E010,5,E007,0.29417678713798523,Rieu,Lattimore,that resourceful man,the man of many ways,ING,MULT
+E011,1,E007,0.7724848389625549,Verity,Lattimore,the man of many turns,the man of many ways,MULT|TURN,MULT
+E011,2,E005,0.6999703645706177,Verity,Fagles,the man of many turns,the man of twists and turns,MULT|TURN,MULT|TURN|COMP
+E011,3,E003,0.44775110483169556,Verity,Chapman,the man of many turns,many a way / wound with his wisdom,MULT|TURN,MULT|WIS
+E011,4,E008,0.39144113659858704,Verity,Lombardo,the man of many turns,the cunning hero,MULT|TURN,ING|EXP
+E011,5,E012,0.37129196524620056,Verity,Wilson,the man of many turns,a complicated man,MULT|TURN,COMP
+E012,1,E007,0.4483996629714966,Wilson,Lattimore,a complicated man,the man of many ways,COMP,MULT
+E012,2,E005,0.42000889778137207,Wilson,Fagles,a complicated man,the man of twists and turns,COMP,MULT|TURN|COMP
+E012,3,E008,0.37974488735198975,Wilson,Lombardo,a complicated man,the cunning hero,COMP,ING|EXP
+E012,4,E011,0.37129196524620056,Wilson,Verity,a complicated man,the man of many turns,COMP,MULT|TURN
+E012,5,E002,0.34670543670654297,Wilson,Butler,a complicated man,ingenious hero,COMP,ING|EXP
