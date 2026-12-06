@@ -1,0 +1,538 @@
+{
+ "english_A": {
+  "wilson_mean_to_others": 0.315602,
+  "wilson_rank_mean_from_lowest": 5,
+  "wilson_loo_centroid": 0.512962,
+  "wilson_rank_loo_from_lowest": 5,
+  "wilson_profile": [
+   [
+    "Lattimore",
+    0.448399
+   ],
+   [
+    "Lawrence",
+    0.443691
+   ],
+   [
+    "Fagles",
+    0.420008
+   ],
+   [
+    "Mandelbaum",
+    0.391239
+   ],
+   [
+    "Lombardo",
+    0.379745
+   ],
+   [
+    "Murray",
+    0.379002
+   ],
+   [
+    "Verity",
+    0.371292
+   ],
+   [
+    "Butler",
+    0.346705
+   ],
+   [
+    "Rieu",
+    0.345224
+   ],
+   [
+    "Chapman",
+    0.284446
+   ],
+   [
+    "Fitzgerald",
+    0.264225
+   ],
+   [
+    "Cowper",
+    0.213825
+   ],
+   [
+    "Butcher",
+    0.070221
+   ],
+   [
+    "Pope",
+    0.060412
+   ]
+  ],
+  "anchor_mean": 0.413233,
+  "other_mean": 0.288976,
+  "anchor_contrast": 0.124257,
+  "anchor_internal_mean": 0.658124,
+  "chapman_as_fourth_anchor": [
+   0.381036,
+   0.289429,
+   0.091607
+  ],
+  "share_of_364_triples_with_contrast_at_least_anchor": 0.032967,
+  "mult_mean": 0.327654,
+  "nonmult_mean": 0.285474,
+  "n_mult": 10,
+  "corr_cosine_jaccard": 0.693202,
+  "corr_cosine_length_difference": -0.077776,
+  "path_group_internal": 0.54333,
+  "capacity_group_internal": 0.255546,
+  "wilson_to_path": 0.381036,
+  "wilson_to_capacity": 0.317117,
+  "pca_variance": [
+   0.171289,
+   0.120334
+  ],
+  "silhouette": {
+   "2": 0.253326,
+   "3": 0.125712,
+   "4": 0.119967,
+   "5": 0.201147,
+   "6": 0.187357
+  },
+  "k": 2,
+  "clusters": {
+   "Butcher": 1,
+   "Butler": 0,
+   "Chapman": 0,
+   "Cowper": 0,
+   "Fagles": 0,
+   "Fitzgerald": 0,
+   "Lattimore": 0,
+   "Lombardo": 0,
+   "Pope": 0,
+   "Rieu": 0,
+   "Verity": 0,
+   "Wilson": 0,
+   "Murray": 0,
+   "Lawrence": 0,
+   "Mandelbaum": 0
+  },
+  "top_pairs": [
+   [
+    "Lattimore",
+    "Verity",
+    0.772485
+   ],
+   [
+    "Fagles",
+    "Verity",
+    0.69997
+   ],
+   [
+    "Lattimore",
+    "Mandelbaum",
+    0.681118
+   ],
+   [
+    "Lattimore",
+    "Murray",
+    0.626559
+   ],
+   [
+    "Verity",
+    "Mandelbaum",
+    0.614602
+   ]
+  ]
+ },
+ "english_B": {
+  "wilson_mean_to_others": 0.22848,
+  "wilson_rank_mean_from_lowest": 3,
+  "wilson_loo_centroid": 0.407504,
+  "wilson_rank_loo_from_lowest": 3,
+  "wilson_profile": [
+   [
+    "Butler",
+    0.400047
+   ],
+   [
+    "Lattimore",
+    0.339518
+   ],
+   [
+    "Rieu",
+    0.319816
+   ],
+   [
+    "Lombardo",
+    0.304913
+   ],
+   [
+    "Fagles",
+    0.270878
+   ],
+   [
+    "Murray",
+    0.251705
+   ],
+   [
+    "Lawrence",
+    0.221129
+   ],
+   [
+    "Fitzgerald",
+    0.214827
+   ],
+   [
+    "Verity",
+    0.212674
+   ],
+   [
+    "Mandelbaum",
+    0.159808
+   ],
+   [
+    "Butcher",
+    0.147023
+   ],
+   [
+    "Cowper",
+    0.142847
+   ],
+   [
+    "Chapman",
+    0.124345
+   ],
+   [
+    "Pope",
+    0.08919
+   ]
+  ],
+  "anchor_mean": 0.274357,
+  "other_mean": 0.215968,
+  "anchor_contrast": 0.058389,
+  "anchor_internal_mean": 0.528197,
+  "chapman_as_fourth_anchor": [
+   0.236854,
+   0.225131,
+   0.011723
+  ],
+  "share_of_364_triples_with_contrast_at_least_anchor": 0.175824,
+  "mult_mean": 0.202692,
+  "nonmult_mean": 0.29295,
+  "n_mult": 10,
+  "corr_cosine_jaccard": 0.524045,
+  "corr_cosine_length_difference": -0.160737,
+  "path_group_internal": 0.450823,
+  "capacity_group_internal": 0.216331,
+  "wilson_to_path": 0.236854,
+  "wilson_to_capacity": 0.278586,
+  "pca_variance": [
+   0.152085,
+   0.11796
+  ],
+  "silhouette": {
+   "2": 0.161447,
+   "3": 0.131839,
+   "4": 0.098796,
+   "5": 0.112939,
+   "6": 0.131378
+  },
+  "k": 2,
+  "clusters": {
+   "Butcher": 1,
+   "Butler": 0,
+   "Chapman": 0,
+   "Cowper": 0,
+   "Fagles": 0,
+   "Fitzgerald": 0,
+   "Lattimore": 0,
+   "Lombardo": 0,
+   "Pope": 0,
+   "Rieu": 0,
+   "Verity": 0,
+   "Wilson": 0,
+   "Murray": 0,
+   "Lawrence": 0,
+   "Mandelbaum": 0
+  },
+  "top_pairs": [
+   [
+    "Fagles",
+    "Verity",
+    0.640181
+   ],
+   [
+    "Lattimore",
+    "Verity",
+    0.579233
+   ],
+   [
+    "Lattimore",
+    "Mandelbaum",
+    0.498656
+   ],
+   [
+    "Chapman",
+    "Pope",
+    0.490809
+   ],
+   [
+    "Cowper",
+    "Lombardo",
+    0.482153
+   ]
+  ]
+ },
+ "english_C": {
+  "wilson_mean_to_others": 0.378868,
+  "wilson_rank_mean_from_lowest": 5,
+  "wilson_loo_centroid": 0.56188,
+  "wilson_rank_loo_from_lowest": 5,
+  "wilson_profile": [
+   [
+    "Lattimore",
+    0.448399
+   ],
+   [
+    "Chapman",
+    0.444096
+   ],
+   [
+    "Lawrence",
+    0.443691
+   ],
+   [
+    "Fagles",
+    0.420008
+   ],
+   [
+    "Fitzgerald",
+    0.414628
+   ],
+   [
+    "Mandelbaum",
+    0.391239
+   ],
+   [
+    "Lombardo",
+    0.379745
+   ],
+   [
+    "Murray",
+    0.379002
+   ],
+   [
+    "Cowper",
+    0.376543
+   ],
+   [
+    "Verity",
+    0.371292
+   ],
+   [
+    "Butler",
+    0.346705
+   ],
+   [
+    "Rieu",
+    0.345224
+   ],
+   [
+    "Butcher",
+    0.283743
+   ],
+   [
+    "Pope",
+    0.259831
+   ]
+  ],
+  "anchor_mean": 0.413233,
+  "other_mean": 0.369495,
+  "anchor_contrast": 0.043738,
+  "anchor_internal_mean": 0.658124,
+  "chapman_as_fourth_anchor": [
+   0.420949,
+   0.362035,
+   0.058914
+  ],
+  "share_of_364_triples_with_contrast_at_least_anchor": 0.118132,
+  "mult_mean": 0.394873,
+  "nonmult_mean": 0.338854,
+  "n_mult": 10,
+  "corr_cosine_jaccard": 0.625983,
+  "corr_cosine_length_difference": 0.046646,
+  "path_group_internal": 0.599782,
+  "capacity_group_internal": 0.314403,
+  "wilson_to_path": 0.420949,
+  "wilson_to_capacity": 0.359822,
+  "pca_variance": [
+   0.163462,
+   0.133825
+  ],
+  "silhouette": {
+   "2": 0.226869,
+   "3": 0.113783,
+   "4": 0.153421,
+   "5": 0.112511,
+   "6": 0.089152
+  },
+  "k": 2,
+  "clusters": {
+   "Butcher": 1,
+   "Butler": 0,
+   "Chapman": 0,
+   "Cowper": 0,
+   "Fagles": 0,
+   "Fitzgerald": 0,
+   "Lattimore": 0,
+   "Lombardo": 0,
+   "Pope": 0,
+   "Rieu": 1,
+   "Verity": 0,
+   "Wilson": 0,
+   "Murray": 0,
+   "Lawrence": 0,
+   "Mandelbaum": 0
+  },
+  "top_pairs": [
+   [
+    "Lattimore",
+    "Verity",
+    0.772485
+   ],
+   [
+    "Fagles",
+    "Verity",
+    0.69997
+   ],
+   [
+    "Lattimore",
+    "Mandelbaum",
+    0.681118
+   ],
+   [
+    "Chapman",
+    "Pope",
+    0.65631
+   ],
+   [
+    "Chapman",
+    "Lattimore",
+    0.64048
+   ]
+  ]
+ },
+ "english_first_extraction_12": {
+  "anchor_mean": 0.413233,
+  "other_mean": 0.2456,
+  "anchor_contrast": 0.167633
+ },
+ "greek": {
+  "n_verses": 217,
+  "family_counts": {
+   "ακηλητ-": 1,
+   "βυσσοδομε-": 7,
+   "δαιφρον-": 19,
+   "δολοφρονε-": 3,
+   "μεγαλητορ-": 29,
+   "ποικιλομητ-": 6,
+   "πολυαιν-": 1,
+   "πολυμητ-": 68,
+   "πολυμηχαν-": 17,
+   "πολυτλα-": 37,
+   "πολυτροπ-": 2,
+   "πολυφρον-": 8,
+   "πτολιπορθ-": 8,
+   "ταλασιφρον-": 11
+  },
+  "centroid_pairs": 91,
+  "centroid_cos_min_mean_max": [
+   0.575612,
+   0.77586,
+   0.934352
+  ],
+  "polytrop_neighbours": [
+   [
+    "πολυφρον-",
+    0.81177
+   ],
+   [
+    "ποικιλομητ-",
+    0.785152
+   ],
+   [
+    "δαιφρον-",
+    0.779774
+   ],
+   [
+    "μεγαλητορ-",
+    0.779053
+   ],
+   [
+    "πτολιπορθ-",
+    0.775017
+   ],
+   [
+    "πολυτλα-",
+    0.771759
+   ],
+   [
+    "δολοφρονε-",
+    0.758255
+   ],
+   [
+    "βυσσοδομε-",
+    0.751347
+   ],
+   [
+    "ταλασιφρον-",
+    0.74886
+   ],
+   [
+    "πολυαιν-",
+    0.7336
+   ],
+   [
+    "πολυμητ-",
+    0.724059
+   ],
+   [
+    "πολυμηχαν-",
+    0.7231
+   ],
+   [
+    "ακηλητ-",
+    0.664074
+   ]
+  ],
+  "polytrop_verse_pair": 0.721877,
+  "verse_pair_mean_all": 0.706938,
+  "verse_pair_mean_between_families": 0.67735,
+  "polytrop_pair_percentile": 0.66991,
+  "polymetis_formula_count": 45,
+  "polytlas_formula_count": 37,
+  "corr_family_mean_similarity_log_size": 0.626896,
+  "pca_variance": [
+   0.219321,
+   0.146791
+  ],
+  "silhouette": {
+   "2": 0.392041,
+   "3": 0.183492,
+   "4": 0.143941,
+   "5": 0.144708,
+   "6": 0.191755
+  },
+  "k": 2,
+  "clusters": {
+   "ακηλητ-": 1,
+   "βυσσοδομε-": 0,
+   "δαιφρον-": 0,
+   "δολοφρονε-": 0,
+   "μεγαλητορ-": 0,
+   "ποικιλομητ-": 0,
+   "πολυαιν-": 0,
+   "πολυμητ-": 0,
+   "πολυμηχαν-": 0,
+   "πολυτλα-": 0,
+   "πολυτροπ-": 0,
+   "πολυφρον-": 0,
+   "πτολιπορθ-": 0,
+   "ταλασιφρον-": 0
+  }
+ }
+}

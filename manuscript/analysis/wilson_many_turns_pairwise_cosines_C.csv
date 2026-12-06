@@ -1,15 +1,15 @@
 rank,comparison_translation,comparison_span,is_explicit_turn_phrase_anchor,cosine_similarity
-1,Lattimore,the man of many ways,True,0.4484
-2,Chapman,the man that many a way / wound with his wisdom,False,0.4441
-3,Lawrence,the various-minded man,False,0.4437
-4,Fagles,the man of twists and turns,True,0.42
-5,Fitzgerald,that man skilled in all ways of contending,False,0.4146
-6,Mandelbaum,the man of many wiles,False,0.3912
-7,Lombardo,the cunning hero,False,0.3797
-8,Murray,the man of many devices,False,0.379
-9,Cowper,"the man, for shrewdness famed / and genius versatile",False,0.3765
-10,Verity,the man of many turns,True,0.3713
-11,Butler,ingenious hero,False,0.3467
-12,Rieu,that resourceful man,False,0.3452
-13,Butcher,"that man, so ready at need",False,0.2837
-14,Pope,the man for wisdom's various arts renown'd,False,0.2598
+1,Lattimore,the man of many ways,True,0.448399
+2,Chapman,the man that many a way / wound with his wisdom,False,0.444096
+3,Lawrence,the various-minded man,False,0.443691
+4,Fagles,the man of twists and turns,True,0.420008
+5,Fitzgerald,that man skilled in all ways of contending,False,0.414628
+6,Mandelbaum,the man of many wiles,False,0.391239
+7,Lombardo,the cunning hero,False,0.379745
+8,Murray,the man of many devices,False,0.379002
+9,Cowper,"the man, for shrewdness famed / and genius versatile",False,0.376543
+10,Verity,the man of many turns,True,0.371292
+11,Butler,ingenious hero,False,0.346705
+12,Rieu,that resourceful man,False,0.345224
+13,Butcher,"that man, so ready at need",False,0.283743
+14,Pope,the man for wisdom's various arts renown'd,False,0.259831

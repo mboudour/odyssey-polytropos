@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 3: Wilson-centred anchor comparison for the fifteen English spans (version C).
+"""Figure 3: Wilson-centered anchor comparison for the fifteen English spans (version C).
 
 Panel A ranks Wilson's cosine similarity to the other fourteen spans, with the three
 many-ways/turns anchors in blue and the anchor and other-span means as lines.
@@ -39,7 +39,7 @@ def main():
 
     df = pairwise.sort_values("cosine_similarity")
     colors = ["#196f8c" if t in ANCHORS else "#aab7c4" for t in df["comparison_translation"]]
-    ax_bar.barh(df["comparison_translation"], df["cosine_similarity"], color=colors, height=0.68)
+    ax_bar.barh([t.replace("Butcher", "Butcher–Lang") for t in df["comparison_translation"]], df["cosine_similarity"], color=colors, height=0.68)
     ax_bar.set_xlim(0, 0.6)
     ax_bar.axvline(anchor_mean, color="#196f8c", lw=1.5, ls="--")
     ax_bar.axvline(other_mean, color="#6c757d", lw=1.2, ls=":")
@@ -49,7 +49,7 @@ def main():
                 color="#56616b", fontsize=9, ha="right")
     ax_bar.set_ylim(-1.3, len(df) - 0.1)
     ax_bar.set_xlabel("Cosine similarity to Wilson's 'a complicated man'")
-    ax_bar.set_title("A. Wilson-centred profile", loc="left", fontweight="bold")
+    ax_bar.set_title("A. Wilson-centered profile", loc="left", fontweight="bold")
 
     for _, r in mapping.iterrows():
         name = r["translation_id"]
@@ -62,7 +62,7 @@ def main():
         ax_pca.scatter(r["pca_1"], r["pca_2"], edgecolor="white", linewidth=0.8, **style)
         dx, dy = OFFSETS.get(name, (8, 4))
         bold = name == "Wilson" or name in ANCHORS
-        ax_pca.annotate(name, (r["pca_1"], r["pca_2"]), xytext=(dx, dy), textcoords="offset points",
+        ax_pca.annotate(name.replace("Butcher", "Butcher–Lang"), (r["pca_1"], r["pca_2"]), xytext=(dx, dy), textcoords="offset points",
                         fontsize=10, fontweight="bold" if bold else "normal",
                         color="#b23a48" if name == "Wilson" else ("#0f4c64" if bold else "#555555"))
     w = mapping.set_index("translation_id").loc["Wilson"]

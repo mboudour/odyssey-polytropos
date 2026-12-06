@@ -37,7 +37,7 @@ def main() -> None:
     # A: One overall descriptive location measure per supplied span.
     order = metrics.sort_values("mean_cosine_to_others", ascending=True)
     colors = ["#b74f4c" if value == "Wilson" else "#5d7f9e" for value in order["translation_id"]]
-    axes[0].barh(order["translation_id"], order["mean_cosine_to_others"], color=colors, height=0.72)
+    axes[0].barh([t.replace("Butcher", "Butcher–Lang") for t in order["translation_id"]], order["mean_cosine_to_others"], color=colors, height=0.72)
     axes[0].invert_yaxis()
     axes[0].set_xlim(0.2, 0.55)
     axes[0].set_xlabel(f"Mean cosine similarity to the other {len(order) - 1} spans")
@@ -58,17 +58,7 @@ def main() -> None:
     ax.spines[["top", "right"]].set_visible(False)
     ax.tick_params(axis="y", length=0)
 
-    fig.text(
-        0.5,
-        0.015,
-        "Fixed all-MiniLM-L6-v2 representation; descriptive comparison of the 15 English spans only.\n"
-        "It does not measure translation quality, Greek lexical equivalence, authorial intention, or reception.",
-        ha="center",
-        va="bottom",
-        fontsize=8.5,
-        color="#4d5661",
-    )
-    fig.subplots_adjust(left=0.18, right=0.97, top=0.92, bottom=0.2)
+    fig.subplots_adjust(left=0.18, right=0.97, top=0.92, bottom=0.12)
     output = FIGURES / "wilson_translationwide_descriptive_profile.png"
     fig.savefig(output, dpi=300, bbox_inches="tight")
     print(output)

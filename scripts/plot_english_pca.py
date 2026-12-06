@@ -1,6 +1,6 @@
 """Figure 1: PCA map of the fifteen English span embeddings (version C).
 
-Usage: python3 scripts/plot_english_pca.py data/english_rendering_pca_C.csv manuscript/figures/english_rendering_pca.png 16.4 13.4
+Usage: python3 scripts/plot_english_pca.py data/english_rendering_pca_C.csv manuscript/figures/english_rendering_pca.png 16.3 13.4
 (the last two arguments are the variance shares of PC1 and PC2, in percent)
 """
 import sys, csv
@@ -17,7 +17,7 @@ for r in rows:
     x, y = float(r["pca_1"]), float(r["pca_2"])
     ax.scatter(x, y, s=70, color="#4a6f8a", edgecolor="white", linewidth=0.8, zorder=3)
     dx, dy = off.get(r["translation_id"], (8, 4))
-    ax.annotate(r["translation_id"], (x, y), xytext=(dx, dy), textcoords="offset points", fontsize=12)
+    ax.annotate(r["translation_id"].replace("Butcher", "Butcher–Lang"), (x, y), xytext=(dx, dy), textcoords="offset points", fontsize=12)
 ax.set_xlabel(f"PC 1 ({v1}% of variance)")
 ax.set_ylabel(f"PC 2 ({v2}% of variance)")
 ax.grid(color="#d7dde4", lw=0.6, zorder=0)

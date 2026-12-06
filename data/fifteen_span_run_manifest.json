@@ -1,0 +1,11 @@
+{
+  "run": "fifteen English spans, versions A (submitted form), B (no head noun), C (head noun throughout)",
+  "script": "scripts/embed_fifteen_spans.py",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "pooling": "mean of token vectors (sentence-transformers default), normalized to unit length",
+  "date": "2026-11-29",
+  "machine": "author's laptop (Intel macOS), CPU",
+  "library_versions": "not recorded on this machine",
+  "reproduction_check": "the twelve spans of the first extraction reproduce the stored embeddings of the original run (e.g. Wilson-Lattimore cosine 0.4484); the Greek verse embeddings were reproduced exactly on the same machine with scripts/embed_greek_verses.py",
+  "outputs": ["data/fifteen_span_embeddings_A.npy", "data/fifteen_span_embeddings_B.npy", "data/fifteen_span_embeddings_C.npy"]
+}

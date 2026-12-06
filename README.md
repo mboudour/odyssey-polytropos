@@ -10,7 +10,7 @@ Data and code for the article *Odysseus πολύτροπος or complicated? An 
 | `embedding_exploration/` | The Greek inventory of 217 verse occurrences across fourteen stem families (`greek_candidate_embedding_metadata.csv`), the verse and family-centroid embeddings, the centroid PCA map, nearest neighbours, silhouette diagnostics and the run manifest (`run_manifest.json`) with model identifiers, commit hash, random seed and input checksums. |
 | `manuscript/analysis/` | Results for the fifteen spans (`fifteen_span_results.json`, `*_C.csv`), the head-noun control, and the analysis outputs of the submission. |
 | `manuscript/figures/` | The figures of the article. |
-| `scripts/` | Analysis, validation and plotting scripts (see `scripts/README.md`). |
+| `scripts/` | Analysis and plotting scripts; `scripts/reproduce_results.py` recomputes every reported number from the stored embeddings (see `scripts/README.md`). |
 
 ## Models
 
@@ -24,3 +24,7 @@ Only the short English spans (a few words each) are included. The full translati
 ## Versions
 
 The tag `submission` marks the materials as submitted; later commits contain the revision.
+
+## Licence
+
+Code under the MIT License; data and derived tables under CC BY 4.0 (see `LICENSE`).
