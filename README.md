@@ -1,5 +1,7 @@
 # odyssey-polytropos
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24902863.svg)](https://doi.org/10.5281/zenodo.24902863)
+
 Data and code for the article *Odysseus πολύτροπος or complicated? An Exploratory Study of Homeric Greek Descriptor Families and Fifteen English Translations of the Odyssey* (Moses Boudourides, *AI & Antiquity*, forthcoming).
 
 ## Contents
@@ -28,3 +30,7 @@ The tag `submission` marks the materials as submitted; later commits contain the
 ## Licence
 
 Code under the MIT License; data and derived tables under CC BY 4.0 (see `LICENSE`).
+
+## How to cite
+
+Boudourides, M. (2026). *Data and code for "Odysseus πολύτροπος or complicated?"* Zenodo. https://doi.org/10.5281/zenodo.24902863
