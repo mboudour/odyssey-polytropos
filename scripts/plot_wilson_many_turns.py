@@ -21,9 +21,10 @@ PAIRWISE = ANALYSIS / "wilson_many_turns_pairwise_cosines_C.csv"
 SUMMARY = ANALYSIS / "wilson_many_turns_anchor_summary_C.csv"
 MAP = ROOT / "data" / "english_rendering_pca_C.csv"
 ANCHORS = {"Lattimore", "Fagles", "Verity"}
-OFFSETS = {"Lattimore": (8, 6), "Verity": (8, -12), "Lawrence": (-40, 9), "Mandelbaum": (6, -15),
-           "Murray": (8, 4), "Fagles": (-48, -14), "Pope": (8, -10), "Chapman": (8, -4), "Wilson": (9, 5),
-           "Fitzgerald": (-74, -4), "Cowper": (-56, 4)}
+OFFSETS = {"Lattimore": (8, 7), "Verity": (8, -15), "Lawrence": (-76, -6), "Mandelbaum": (8, -17),
+           "Murray": (8, 5), "Fagles": (-52, -18), "Pope": (-40, -16), "Chapman": (8, -14), "Wilson": (10, 6),
+           "Fitzgerald": (-88, -5), "Cowper": (-62, 6), "Rieu": (8, 5), "Butcher": (8, 5), "Butler": (8, 5),
+           "Lombardo": (8, 5)}
 
 
 def main():
@@ -33,8 +34,8 @@ def main():
     anchor_mean = float(summary["Wilson mean cosine to explicit turn-phrase anchors"])
     other_mean = float(summary["Wilson mean cosine to other non-anchor renderings"])
 
-    plt.rcParams.update({"font.family": "DejaVu Serif", "font.size": 10})
-    fig, (ax_bar, ax_pca) = plt.subplots(1, 2, figsize=(12.0, 5.4),
+    plt.rcParams.update({"font.family": "DejaVu Serif", "font.size": 12})
+    fig, (ax_bar, ax_pca) = plt.subplots(1, 2, figsize=(13.0, 6.4),
                                          gridspec_kw={"width_ratios": [1.0, 1.1]})
 
     df = pairwise.sort_values("cosine_similarity")
@@ -44,9 +45,9 @@ def main():
     ax_bar.axvline(anchor_mean, color="#196f8c", lw=1.5, ls="--")
     ax_bar.axvline(other_mean, color="#6c757d", lw=1.2, ls=":")
     ax_bar.text(anchor_mean + 0.006, len(df) - 0.3, f"anchor mean {anchor_mean:.3f}",
-                color="#0f4c64", fontsize=9)
+                color="#0f4c64", fontsize=11)
     ax_bar.text(other_mean - 0.006, -0.9, f"other-span mean {other_mean:.3f}",
-                color="#56616b", fontsize=9, ha="right")
+                color="#3c454e", fontsize=11, ha="right")
     ax_bar.set_ylim(-1.3, len(df) - 0.1)
     ax_bar.set_xlabel("Cosine similarity to Wilson's 'a complicated man'")
     ax_bar.set_title("A. Wilson-centered profile", loc="left", fontweight="bold")
@@ -58,13 +59,13 @@ def main():
         elif name in ANCHORS:
             style = dict(s=75, color="#196f8c", zorder=3)
         else:
-            style = dict(s=50, color="#b6c2cc", zorder=2)
+            style = dict(s=60, color="#8fa1b1", zorder=2)
         ax_pca.scatter(r["pca_1"], r["pca_2"], edgecolor="white", linewidth=0.8, **style)
         dx, dy = OFFSETS.get(name, (8, 4))
         bold = name == "Wilson" or name in ANCHORS
         ax_pca.annotate(name.replace("Butcher", "Butcher–Lang"), (r["pca_1"], r["pca_2"]), xytext=(dx, dy), textcoords="offset points",
-                        fontsize=10, fontweight="bold" if bold else "normal",
-                        color="#b23a48" if name == "Wilson" else ("#0f4c64" if bold else "#555555"))
+                        fontsize=12, fontweight="bold" if bold else "normal",
+                        color="#b23a48" if name == "Wilson" else ("#0f4c64" if bold else "#333333"))
     w = mapping.set_index("translation_id").loc["Wilson"]
     for a in ANCHORS:
         p = mapping.set_index("translation_id").loc[a]
