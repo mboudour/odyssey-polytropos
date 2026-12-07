@@ -7,7 +7,7 @@ Run all scripts from the repository root.
 | Script | What it does | Command |
 |---|---|---|
 | `reproduce_results.py` | Recomputes every number reported in the text and tables from the stored embeddings (English versions A, B and C; the twelve spans of the first extraction; all Greek statistics). No model download needed. Writes `manuscript/analysis/reproduced_numbers.json`, the 105-pair table `english_pairwise_cosines_C.csv`, and the CSV inputs to Figures 1–3. | `python3 scripts/reproduce_results.py` |
-| `plot_english_pca.py` | Figure 1: PCA map of the fifteen English spans (version C). | `python3 scripts/plot_english_pca.py data/english_rendering_pca_C.csv manuscript/figures/english_rendering_pca.png 16.3 13.4` |
+| `plot_english_pca.py` | Figure 1: PCA map of the fifteen English spans (version C). | `python3 scripts/plot_english_pca.py data/english_rendering_pca_C.csv manuscript/figures/english_rendering_pca.png 17.3 12.6` |
 | `plot_wilson_translationwide.py` | Figure 2: each span's mean cosine similarity to the other fourteen. | `python3 scripts/plot_wilson_translationwide.py` |
 | `plot_wilson_many_turns.py` | Figure 3: Wilson-centered anchor comparison. | `python3 scripts/plot_wilson_many_turns.py` |
 | `plot_greek_pca.py` | Figure 4: PCA map of the fourteen Greek family centroids. | `python3 scripts/plot_greek_pca.py embedding_exploration/greek_stem_centroid_map.csv manuscript/figures/greek_stem_centroid_pca.png 21.9 14.7` |

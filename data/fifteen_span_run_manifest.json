@@ -3,9 +3,13 @@
   "script": "scripts/embed_fifteen_spans.py",
   "model": "sentence-transformers/all-MiniLM-L6-v2",
   "pooling": "mean of token vectors (sentence-transformers default), normalized to unit length",
-  "date": "2026-11-29",
+  "date": "2026-12-07",
   "machine": "author's laptop (Intel macOS), CPU",
-  "library_versions": "not recorded on this machine",
-  "reproduction_check": "the twelve spans of the first extraction reproduce the stored embeddings of the original run (e.g. Wilson-Lattimore cosine 0.4484); the Greek verse embeddings were reproduced exactly on the same machine with scripts/embed_greek_verses.py",
-  "outputs": ["data/fifteen_span_embeddings_A.npy", "data/fifteen_span_embeddings_B.npy", "data/fifteen_span_embeddings_C.npy"]
+  "library_versions": "python 3.12.7, numpy 2.2.6, torch 2.2.2, transformers 4.57.1, sentence-transformers 5.1.1",
+  "reproduction_check": "the twelve spans of the first extraction reproduce the stored embeddings of the original run (e.g. Wilson-Lattimore cosine 0.4484); versions A and B and fourteen of the fifteen version-C vectors are identical to the run of 2026-11-29, the only change being Butler's span in version C (\"that ingenious hero\", demonstrative kept as printed); the Greek verse embeddings were reproduced exactly on the same machine with scripts/embed_greek_verses.py",
+  "outputs": [
+    "data/fifteen_span_embeddings_A.npy",
+    "data/fifteen_span_embeddings_B.npy",
+    "data/fifteen_span_embeddings_C.npy"
+  ]
 }

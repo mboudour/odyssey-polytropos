@@ -51,7 +51,7 @@ SPANS = {
     },
     "C_head_noun_everywhere": {
         "Butcher": "that man, so ready at need",
-        "Butler": "ingenious hero",
+        "Butler": "that ingenious hero",
         "Chapman": "the man that many a way / wound with his wisdom",
         "Cowper": "the man, for shrewdness famed / and genius versatile",
         "Fagles": "the man of twists and turns",

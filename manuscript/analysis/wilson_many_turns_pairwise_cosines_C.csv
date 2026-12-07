@@ -9,7 +9,7 @@ rank,comparison_translation,comparison_span,is_explicit_turn_phrase_anchor,cosin
 8,Murray,the man of many devices,False,0.379002
 9,Cowper,"the man, for shrewdness famed / and genius versatile",False,0.376543
 10,Verity,the man of many turns,True,0.371292
-11,Butler,ingenious hero,False,0.346705
-12,Rieu,that resourceful man,False,0.345224
+11,Rieu,that resourceful man,False,0.345224
+12,Butler,that ingenious hero,False,0.301764
 13,Butcher,"that man, so ready at need",False,0.283743
 14,Pope,the man for wisdom's various arts renown'd,False,0.259831

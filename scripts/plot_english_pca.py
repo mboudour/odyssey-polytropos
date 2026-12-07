@@ -1,6 +1,6 @@
 """Figure 1: PCA map of the fifteen English span embeddings (version C).
 
-Usage: python3 scripts/plot_english_pca.py data/english_rendering_pca_C.csv manuscript/figures/english_rendering_pca.png 16.3 13.4
+Usage: python3 scripts/plot_english_pca.py data/english_rendering_pca_C.csv manuscript/figures/english_rendering_pca.png 17.3 12.6
 (the last two arguments are the variance shares of PC1 and PC2, in percent)
 """
 import sys, csv
@@ -11,8 +11,8 @@ src, out, v1, v2 = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
 rows = list(csv.DictReader(open(src, encoding="utf-8")))
 plt.rcParams.update({"font.family": "DejaVu Serif", "font.size": 12})
 fig, ax = plt.subplots(figsize=(9, 7))
-off = {"Lattimore": (8, 6), "Verity": (8, -12), "Lawrence": (-62, -14), "Mandelbaum": (6, -15),
-       "Murray": (8, 4), "Fagles": (8, -10), "Wilson": (8, 4), "Pope": (8, -10), "Chapman": (8, 2)}
+off = {"Lattimore": (8, 8), "Verity": (8, -12), "Lawrence": (-62, -14), "Mandelbaum": (6, -17),
+       "Murray": (8, 4), "Fagles": (8, -10), "Wilson": (8, 8), "Fitzgerald": (-78, -16), "Pope": (8, -10), "Chapman": (8, 2)}
 for r in rows:
     x, y = float(r["pca_1"]), float(r["pca_2"])
     ax.scatter(x, y, s=70, color="#4a6f8a", edgecolor="white", linewidth=0.8, zorder=3)

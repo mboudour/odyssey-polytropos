@@ -278,9 +278,9 @@
   ]
  },
  "english_C": {
-  "wilson_mean_to_others": 0.378868,
+  "wilson_mean_to_others": 0.375658,
   "wilson_rank_mean_from_lowest": 5,
-  "wilson_loo_centroid": 0.56188,
+  "wilson_loo_centroid": 0.557797,
   "wilson_rank_loo_from_lowest": 5,
   "wilson_profile": [
    [
@@ -324,12 +324,12 @@
     0.371292
    ],
    [
-    "Butler",
-    0.346705
-   ],
-   [
     "Rieu",
     0.345224
+   ],
+   [
+    "Butler",
+    0.301764
    ],
    [
     "Butcher",
@@ -341,34 +341,34 @@
    ]
   ],
   "anchor_mean": 0.413233,
-  "other_mean": 0.369495,
-  "anchor_contrast": 0.043738,
+  "other_mean": 0.36541,
+  "anchor_contrast": 0.047823,
   "anchor_internal_mean": 0.658124,
   "chapman_as_fourth_anchor": [
    0.420949,
-   0.362035,
-   0.058914
+   0.357541,
+   0.063408
   ],
   "share_of_364_triples_with_contrast_at_least_anchor": 0.118132,
   "mult_mean": 0.394873,
-  "nonmult_mean": 0.338854,
+  "nonmult_mean": 0.327619,
   "n_mult": 10,
-  "corr_cosine_jaccard": 0.625983,
-  "corr_cosine_length_difference": 0.046646,
+  "corr_cosine_jaccard": 0.645651,
+  "corr_cosine_length_difference": 0.06457,
   "path_group_internal": 0.599782,
-  "capacity_group_internal": 0.314403,
+  "capacity_group_internal": 0.324583,
   "wilson_to_path": 0.420949,
-  "wilson_to_capacity": 0.359822,
+  "wilson_to_capacity": 0.350833,
   "pca_variance": [
-   0.163462,
-   0.133825
+   0.173252,
+   0.125903
   ],
   "silhouette": {
-   "2": 0.226869,
-   "3": 0.113783,
-   "4": 0.153421,
-   "5": 0.112511,
-   "6": 0.089152
+   "2": 0.210317,
+   "3": 0.196802,
+   "4": 0.152105,
+   "5": 0.110038,
+   "6": 0.080484
   },
   "k": 2,
   "clusters": {
@@ -420,6 +420,11 @@
   "anchor_mean": 0.413233,
   "other_mean": 0.2456,
   "anchor_contrast": 0.167633
+ },
+ "english_C_twelve_translations": {
+  "anchor_mean": 0.413233,
+  "other_mean": 0.350697,
+  "anchor_contrast": 0.062536
  },
  "greek": {
   "n_verses": 217,

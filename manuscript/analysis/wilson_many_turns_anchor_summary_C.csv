@@ -1,4 +1,4 @@
 metric,value,n_pairs
 Wilson mean cosine to explicit turn-phrase anchors,0.413233,3
-Wilson mean cosine to other non-anchor renderings,0.369495,11
+Wilson mean cosine to other non-anchor renderings,0.36541,11
 Internal mean cosine of anchors,0.658124,3
